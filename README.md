@@ -1,6 +1,4 @@
-# 🌱 Green Software Auditor
-### System Architecture Design Challenge
-
+# 🌱 System Architecture Challenge: Green Software Auditor
 ---
 
 ## 📌 سياق التحدي
@@ -109,5 +107,3 @@
 ---
 
 ## 🍃 بالتوفيق للجميع!
-
-**Algerian Tech Makers**
